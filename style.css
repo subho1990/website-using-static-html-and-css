@@ -1,0 +1,93 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /*font-size:25px;
+    font-weight: 500;*/
+}
+.main-table{
+    width: 100%;
+    border: 3px solid black;
+    background-color: darkorange;
+    border-radius: 9px;
+}
+.main-table td{
+    border: 3px solid black;
+    border-radius: 9px;
+    vertical-align: top;
+}
+.cover-bg{
+    background-image: url(images/cover-bg.webp);
+    background-size:cover;
+    height: 750px;
+}
+.navigation{
+    width: 100%;
+    border: 3px solid white;
+    background-color:fuchsia;
+    border-radius: 9px;
+}
+.navigation td{
+    border: 3px solid white;
+    border-radius: 9px;
+    text-align: center;
+    background-color:darkslateblue;
+}
+.navigation a{
+    color: white;
+    text-decoration:none;
+}
+.navigation a:hover{
+    color: cyan;
+    text-decoration:underline;
+}
+.content-box, .big-box, .side-box{
+    padding: 1%;
+    background-color: green;
+    color: white;
+    text-align: left;
+    vertical-align: top;
+}
+.content-box button, .big-box button, .side-box button, .buttons{
+    margin: 15px 0px 15px 0px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 9px;
+}
+.image-area img{
+    margin: 1%;
+    padding: 0%;
+    border: 3px solid blue;
+    border-radius: 27px;
+}
+.content-box img, .side-box img{
+    float: left;
+    margin: 0px 15px 15px 0px;
+    border: 3px solid white;
+    border-radius: 9px;
+}
+/*.side-box img{
+    float: none;
+    margin-top: 15px;
+}*/
+.content-box td{
+    border: 3px solid yellow; 
+    border-radius: 9px;
+    padding: 1%;
+}
+.contact-form{
+    background-color: salmon;
+    border: 3px solid magenta;
+    border-radius: 9px;
+}
+.contact-form input, textarea{
+    width: 50%;
+    border: 3px solid brown;
+    border-radius: 9px;
+    padding: 1%;
+    margin: 0.5%;
+}
+.buttons{
+    width: 25px;
+}
+
+     
+
